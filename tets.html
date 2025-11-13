@@ -1,0 +1,295 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>Shivalik Café Menu</title>
+
+<style>
+    body {
+        margin:0;
+        padding:0;
+        font-family: 'Arial', sans-serif;
+        background:#151515;
+        display:flex;
+        justify-content:center;
+    }
+
+    .menu-box {
+        width: 750px;
+        background: #151515;
+        padding-bottom: 40px;
+        color: #fff;
+        position: relative;
+        overflow: hidden;
+    }
+
+    /* ---------------- HEADER IMAGE ---------------- */
+    .top-banner {
+        width:100%;
+        height: 200px;
+        background-image:url('https://images.unsplash.com/photo-1556911220-bff31c812dba');
+        background-size: cover;
+        background-position: center;
+        border-bottom: 4px solid #f6a000;
+    }
+
+    /* ---------------- HEADING ---------------- */
+    h1 {
+        font-size: 52px;
+        font-weight: 800;
+        margin:20px 0 0 0;
+        line-height:1.1;
+        text-align:center;
+    }
+
+    h2 {
+        font-size: 18px;
+        text-align:center;
+        margin-top:10px;
+        color:#f6a000;
+        font-weight:600;
+        line-height:1.4;
+    }
+
+    /* ---------------- DECORATIVE FOOD IMAGES ---------------- */
+    .side-img {
+        position: absolute;
+        width:140px;
+        opacity:0.85;
+        border-radius:12px;
+    }
+    .img-right-top  { top: 80px; right: -20px; }
+    .img-left-mid   { top: 300px; left: -20px; }
+    .img-right-btm  { bottom: 80px; right: -20px; }
+
+    /* ---------------- SECTION TITLE ---------------- */
+    .section {
+        margin-top:40px;
+        font-size:26px;
+        font-weight:700;
+        color:#f6a000;
+        border-bottom:2px solid rgba(255,255,255,0.2);
+        padding-bottom:8px;
+        display:flex;
+        align-items:center;
+        gap:8px;
+    }
+
+    .section-icon {
+        width:30px;
+        height:30px;
+        vertical-align:middle;
+    }
+
+    /* ---------------- ITEM LIST ---------------- */
+    .list {
+        margin-top:15px;
+        font-size:20px;
+        font-weight:600;
+    }
+
+    .item {
+        display:flex;
+        justify-content:space-between;
+        padding:10px 0;
+        border-bottom:1px solid rgba(255,255,255,0.1);
+    }
+
+    .item-name { color:#ffffff; width:70%; }
+    .price { color:#f6a000; width:25%; text-align:right; font-weight:700; }
+
+
+.section {
+    margin-top: 40px;
+    font-size: 26px;
+    font-weight: 700;
+    color: #f6a000;
+    border-bottom: navajowhite;
+    padding-bottom: 8px;
+    display: flex;
+    align-items: center;
+    gap: 8px;
+}
+
+.top-banner {
+    width: 100%;
+    height: 200px;
+    background-size: cover;
+    background-position: center;
+    border-bottom: 4px solid #f6a000;
+    display: none;
+}
+
+
+
+img.side-img.img-left-mid {
+    position: absolute;
+    right: 0;
+    left: 0;
+    display: none;
+}
+
+.list {
+    border: solid 2px #ffffff1f;
+    border-radius: 10px;
+    padding: 30px;
+}
+
+
+
+
+</style>
+
+</head>
+<body>
+
+<div class="menu-box">
+
+    <!-- TOP HEADER IMAGE -->
+    <div class="top-banner"></div>
+
+    <!-- DECORATIVE FOOD IMAGES -->
+    <img src="https://images.unsplash.com/photo-1601050690597-df61e3c032f0" class="side-img img-right-top">
+    <img src="https://images.unsplash.com/photo-1600891964599-f61ba0e24092" class="side-img img-left-mid">
+    <img src="https://images.unsplash.com/photo-1512621776951-a57141f2eefd" class="side-img img-right-btm">
+
+    <!-- MAIN HEADING -->
+    <h1>Shivalik Café</h1>
+    <h2>
+        Mob: 9418412218, 9805035072 <br>
+        Near Hitachi ATM, Shivalik Nagar Sec3, Jharmajri Baddi
+    </h2>
+
+    <!-- BREAKFAST -->
+    <div class="section">
+        <img src="https://cdn-icons-png.flaticon.com/512/857/857681.png" class="section-icon">
+        Breakfast
+    </div>
+    <div class="list">
+        <div class="item"><div class="item-name">Pratha Aalu</div><div class="price">30</div></div>
+        <div class="item"><div class="item-name">Prantha Mix</div><div class="price">40</div></div>
+        <div class="item"><div class="item-name">Paneer Pratha</div><div class="price">60</div></div>
+        <div class="item"><div class="item-name">Egg Partha</div><div class="price">60</div></div>
+        <div class="item"><div class="item-name">Bread Omelete</div><div class="price">50</div></div>
+    </div>
+
+    <!-- CHINESE -->
+    <div class="section">
+        <img src="https://cdn-icons-png.flaticon.com/512/925/925014.png" class="section-icon">
+        Sizzlers Chinese Veg
+    </div>
+    <div class="list">
+        <div class="item"><div class="item-name">Paneer Chilli</div><div class="price">160</div></div>
+        <div class="item"><div class="item-name">Veg Manchurian</div><div class="price">130</div></div>
+        <div class="item"><div class="item-name">Chilli Potato</div><div class="price">130</div></div>
+        <div class="item"><div class="item-name">Veg Spring Roll</div><div class="price">60</div></div>
+        <div class="item"><div class="item-name">Mushroom Chilli</div><div class="price">150</div></div>
+        <div class="item"><div class="item-name">Veg Noodle</div><div class="price">50</div></div>
+        <div class="item"><div class="item-name">Veg Soup</div><div class="price">50</div></div>
+        <div class="item"><div class="item-name">Veg Manchow Soup</div><div class="price">60</div></div>
+        <div class="item"><div class="item-name">Veg Thupka</div><div class="price">50</div></div>
+        <div class="item"><div class="item-name">Tomato Soup</div><div class="price">60</div></div>
+    </div>
+
+    <!-- RICE & NOODLES VEG -->
+    <div class="section">
+        <img src="https://cdn-icons-png.flaticon.com/512/706/706164.png" class="section-icon">
+        Rice & Noodles Veg
+    </div>
+    <div class="list">
+        <div class="item"><div class="item-name">Veg Fried Rice</div><div class="price">140</div></div>
+        <div class="item"><div class="item-name">Veg Chopsey</div><div class="price">130</div></div>
+        <div class="item"><div class="item-name">Veg Schezwan Fried Rice</div><div class="price">150</div></div>
+        <div class="item"><div class="item-name">Paneer Fried Rice</div><div class="price">170</div></div>
+    </div>
+
+    <!-- MAIN COURSE VEG -->
+    <div class="section">
+        <img src="https://cdn-icons-png.flaticon.com/512/1046/1046857.png" class="section-icon">
+        Main Course Veg
+    </div>
+    <div class="list">
+        <div class="item"><div class="item-name">Paneer Lababdaar</div><div class="price">140–230</div></div>
+        <div class="item"><div class="item-name">Paneer Butter Masala</div><div class="price">130–220</div></div>
+        <div class="item"><div class="item-name">Kadai Paneer</div><div class="price">130–200</div></div>
+        <div class="item"><div class="item-name">Mix Veg</div><div class="price">150</div></div>
+        <div class="item"><div class="item-name">Shahi Paneer</div><div class="price">140–260</div></div>
+        <div class="item"><div class="item-name">Mutter Paneer</div><div class="price">180</div></div>
+        <div class="item"><div class="item-name">Veg Kofta</div><div class="price">150</div></div>
+        <div class="item"><div class="item-name">Aloo Gobhi</div><div class="price">140</div></div>
+        <div class="item"><div class="item-name">Jeera Aloo</div><div class="price">100</div></div>
+        <div class="item"><div class="item-name">Mushroom Masala</div><div class="price">150</div></div>
+        <div class="item"><div class="item-name">Mushroom Mutter</div><div class="price">160</div></div>
+        <div class="item"><div class="item-name">Aloo Mutter</div><div class="price">130</div></div>
+        <div class="item"><div class="item-name">Dal Makhani</div><div class="price">110–150</div></div>
+        <div class="item"><div class="item-name">Palak Paneer</div><div class="price">150</div></div>
+        <div class="item"><div class="item-name">Paneer Bhurji</div><div class="price">270</div></div>
+        <div class="item"><div class="item-name">Yellow Dal</div><div class="price">100–150</div></div>
+    </div>
+
+    <!-- RICE VEG -->
+    <div class="section">
+        <img src="https://cdn-icons-png.flaticon.com/512/3174/3174880.png" class="section-icon">
+        Rice Veg
+    </div>
+    <div class="list">
+        <div class="item"><div class="item-name">Steam Rice</div><div class="price">90</div></div>
+        <div class="item"><div class="item-name">Jeera Rice</div><div class="price">100</div></div>
+        <div class="item"><div class="item-name">Veg Pulao</div><div class="price">130</div></div>
+        <div class="item"><div class="item-name">Veg Biryani</div><div class="price">140</div></div>
+    </div>
+
+    <!-- VEG THALI -->
+    <div class="section">
+        <img src="https://cdn-icons-png.flaticon.com/512/2276/2276931.png" class="section-icon">
+        Veg Thali
+    </div>
+    <div class="list">
+        <div class="item"><div class="item-name">Veg Thali (4 Roti, Dal, Sabji, Raita, Rice)</div><div class="price">100</div></div>
+        <div class="item"><div class="item-name">Special Thali (Butter Roti, Dal Makhni, Kadai Paneer, Sabji, Raita, Jeera Rice)</div><div class="price">160</div></div>
+    </div>
+
+    <!-- RICE & NOODLE NON VEG -->
+    <div class="section">
+        <img src="https://cdn-icons-png.flaticon.com/512/1046/1046751.png" class="section-icon">
+        Rice & Noodle (Non-Veg)
+    </div>
+    <div class="list">
+        <div class="item"><div class="item-name">Egg Fried Rice</div><div class="price">130</div></div>
+        <div class="item"><div class="item-name">Chicken Fried Rice</div><div class="price">180</div></div>
+        <div class="item"><div class="item-name">Chicken Schezwan Fried Rice</div><div class="price">220</div></div>
+        <div class="item"><div class="item-name">Chicken Soup</div><div class="price">80</div></div>
+        <div class="item"><div class="item-name">Chicken Mancho Soup</div><div class="price">90</div></div>
+        <div class="item"><div class="item-name">Chicken Spring Roll</div><div class="price">120</div></div>
+    </div>
+
+    <!-- NON VEG MAIN COURSE -->
+    <div class="section">
+        <img src="https://cdn-icons-png.flaticon.com/512/706/706177.png" class="section-icon">
+        Main Course Non-Veg
+    </div>
+
+    <div class="list">
+        <div class="item"><div class="item-name">Butter Chicken Masala</div><div class="price">200–390</div></div>
+        <div class="item"><div class="item-name">Chicken Masala</div><div class="price">180–380</div></div>
+        <div class="item"><div class="item-name">Rada Chicken</div><div class="price">200–390</div></div>
+        <div class="item"><div class="item-name">Chicken Curry</div><div class="price">170–280</div></div>
+        <div class="item"><div class="item-name">Egg Curry</div><div class="price">150</div></div>
+        <div class="item"><div class="item-name">Chicken Do Pyaza</div><div class="price">180–390</div></div>
+        <div class="item"><div class="item-name">Chilli Chicken</div><div class="price">200–360</div></div>
+        <div class="item"><div class="item-name">Fry Chicken</div><div class="price">180–350</div></div>
+    </div>
+
+    <!-- NON VEG THALI -->
+    <div class="section">
+        <img src="https://cdn-icons-png.flaticon.com/512/1046/1046751.png" class="section-icon">
+        Non Veg Thali
+    </div>
+    <div class="list">
+        <div class="item"><div class="item-name">Chicken, Jeera Rice, 4 Butter Roti, Raita, Salad</div><div class="price">230</div></div>
+    </div>
+
+</div>
+
+</body>
+</html>
